@@ -1,5 +1,5 @@
 {
-  "name": "portfolio",
+  "name": "aboutMe",
   "version": "0.0.0",
   "scripts": {
     "ng": "ng",
@@ -17,8 +17,12 @@
     "@angular/forms": "^22.0.0",
     "@angular/platform-browser": "^22.0.0",
     "@angular/router": "^22.0.0",
+    "@fortawesome/fontawesome-free": "^7.3.0",
+    "aos": "^2.3.4",
+    "bootstrap": "^5.3.8",
     "rxjs": "~7.8.0",
-    "tslib": "^2.3.0"
+    "tslib": "^2.3.0",
+    "typed.js": "^3.0.0"
   },
   "devDependencies": {
     "@angular/build": "^22.0.6",
