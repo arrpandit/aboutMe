@@ -1,0 +1,35 @@
+/* Centered pill navbar */
+nav {
+  position: absolute;
+  top: 1.75rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 50;
+  width: auto;
+
+  .nav-container {
+    display: inline-flex;
+    gap: 1.75rem;
+    align-items: center;
+    background: rgba(255,255,255,0.04);
+    padding: 0.6rem 1.25rem;
+    border-radius: 999px;
+    box-shadow: 0 6px 30px rgba(2,6,23,0.4);
+    backdrop-filter: blur(6px);
+
+    a {
+      color: rgba(255,255,255,0.75);
+      text-decoration: none;
+      padding: 0.45rem 0.6rem;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+
+    a.active {
+      color: #8ec5ff;
+      background: linear-gradient(90deg, rgba(79,70,229,0.12), rgba(79,70,229,0.06));
+    }
+
+    i { color: rgba(255,255,255,0.8); margin-left: 0.4rem; }
+  }
+}
