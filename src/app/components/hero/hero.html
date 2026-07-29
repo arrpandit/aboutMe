@@ -1,82 +1,31 @@
-<section class="hero">
+<section class="hero" id="home">
 
   <div class="gradient gradient1"></div>
   <div class="gradient gradient2"></div>
 
   <div class="content">
 
-    <h1>
-      Hey, I'm
-      <span>Alok.</span>
-    </h1>
+    <div class="grid">
+      <div class="left">
+        <h1>
+          Hey, I'm
+          <span>Alok.</span>
+        </h1>
 
-    <p class="description">
+        <p class="description">
+          I design and build secure, scalable backend systems and cloud-native applications for enterprise teams.
+        </p>
 
-      I'm a Senior Software Engineer who loves
-      building scalable backend systems using
-      Node.js, NestJS and AWS.
-
-    </p>
-
-    <p class="sub">
-
-      Currently working at Rohde & Schwarz and
-      building cloud-native applications.
-
-    </p>
-
-    <div class="buttons">
-
-      <button class="btn primary" (click)="toggleProjects()" type="button">
-        View Projects →
-      </button>
-
-      <button class="btn secondary" (click)="toggleAbout()" type="button">
-        More about me
-      </button>
-
-    </div>
-
-    <!-- Inline previews shown on button click -->
-    <div class="preview about-preview" *ngIf="showAbout()">
-      <h3>{{ aboutData.name }} — {{ aboutData.title }}</h3>
-      <p><strong>Location:</strong> {{ aboutData.location }} • <strong>Phone:</strong> {{ aboutData.phone }}</p>
-      <p><strong>Email:</strong> <a href="mailto:{{ aboutData.email }}">{{ aboutData.email }}</a></p>
-      <p>
-        <a href="{{ aboutData.linkedin }}" target="_blank" rel="noreferrer">LinkedIn</a> •
-        <a href="{{ aboutData.leetcode }}" target="_blank" rel="noreferrer">LeetCode</a>
-      </p>
-
-      <h4>Professional Summary</h4>
-      <p>{{ aboutData.summary }}</p>
-
-      <h4>Skills</h4>
-      <div class="skills">
-        <span class="skill" *ngFor="let s of aboutData.skills">{{ s }}</span>
+        <p class="sub">
+          Currently shaping platform solutions at Rohde & Schwarz, with a focus on APIs, identity, automation, and reliable delivery.
+        </p>
       </div>
 
-      <h4>Achievements</h4>
-      <ul>
-        <li *ngFor="let a of aboutData.achievements">{{ a }}</li>
-      </ul>
-
-      <h4>Education</h4>
-      <p>{{ aboutData.education.degree }}, {{ aboutData.education.college }} ({{ aboutData.education.years }})</p>
-    </div>
-
-    <div class="preview projects-preview" *ngIf="showProjects()">
-      <h3>Experience</h3>
-      <div *ngFor="let e of experience" class="exp">
-        <strong>{{ e.role }}</strong> — {{ e.company }} <em>({{ e.period }})</em>
-        <ul>
-          <li *ngFor="let b of e.bullets">{{ b }}</li>
-        </ul>
+      <div class="right">
+        <div class="avatar" aria-label="Profile portrait placeholder">
+          <img src="assets/profile.jpeg" alt="Alok Ranjan" />
+        </div>
       </div>
-
-      <h4>Projects</h4>
-      <ul>
-        <li *ngFor="let p of projects"><strong>{{ p.name }}</strong> — {{ p.description }}</li>
-      </ul>
     </div>
 
   </div>

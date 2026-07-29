@@ -11,25 +11,23 @@ nav {
     display: inline-flex;
     gap: 1.75rem;
     align-items: center;
-    background: rgba(255,255,255,0.04);
-    padding: 0.6rem 1.25rem;
+    background: rgba(255, 255, 255, 0.92);
+    padding: 0.7rem 1.35rem;
     border-radius: 999px;
-    box-shadow: 0 6px 30px rgba(2,6,23,0.4);
-    backdrop-filter: blur(6px);
+    box-shadow: 0 20px 60px rgba(15, 23, 42, 0.12);
+    backdrop-filter: blur(12px);
 
     a {
-      color: rgba(255,255,255,0.75);
+      color: #1f2937;
       text-decoration: none;
-      padding: 0.45rem 0.6rem;
+      padding: 0.5rem 0.8rem;
       border-radius: 999px;
       font-weight: 600;
     }
 
     a.active {
-      color: #8ec5ff;
-      background: linear-gradient(90deg, rgba(79,70,229,0.12), rgba(79,70,229,0.06));
+      color: #1d4ed8;
+      background: rgba(59, 130, 246, 0.12);
     }
-
-    i { color: rgba(255,255,255,0.8); margin-left: 0.4rem; }
   }
 }

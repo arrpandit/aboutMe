@@ -1,15 +1,14 @@
 <section id="projects">
 
-  <div
-    *ngFor="let project of projects"
-  >
-    <h4>
-      {{ project.title }}
-    </h4>
+  <div class="section-header">
+    <h2>Projects</h2>
+    <p>Detailed examples of my work showing full-stack skills, cloud integration, and scalable architecture.</p>
+  </div>
 
-    <p>
-      {{ project.tech }}
-    </p>
+  <div class="project-card" *ngFor="let project of projects">
+    <h4>{{ project.title }}</h4>
+    <p>{{ project.description }}</p>
+    <div class="project-meta">{{ project.tech }}</div>
   </div>
 
 </section>

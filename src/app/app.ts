@@ -11,7 +11,7 @@ import { Skills } from './components/skills/skills';
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [Navbar, Hero, About, Skills, Experience, Projects, Contact, Footer],
+  imports: [Navbar, Hero, About, Skills, Projects, Contact, Footer],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })

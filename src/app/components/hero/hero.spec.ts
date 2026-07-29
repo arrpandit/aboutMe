@@ -19,4 +19,10 @@ describe('Hero', () => {
   it('should create', () => {
     expect(component).toBeTruthy();
   });
+
+  it('should expose a polished professional summary', () => {
+    expect(component.aboutData.summary).toContain('Senior Software Engineer');
+    expect(component.aboutData.skills).toContain('NestJS');
+    expect(component.aboutData.highlights.length).toBeGreaterThan(0);
+  });
 });
