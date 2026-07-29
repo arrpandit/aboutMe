@@ -1,14 +1,19 @@
 <section id="skills">
 
   <div class="section-header">
-    <h2>Skills</h2>
-    <p>Core technologies and tools I use to build backend systems, cloud services, and developer workflows.</p>
+    <h2>Skills & Expertise</h2>
+    <p>A collection of technologies I'm proficient with, from languages to frameworks and tools.</p>
   </div>
 
-  <div class="skill-grid">
-    <div class="skill-card" *ngFor="let skill of skills">
-      <i [class]="skill.icon"></i>
-      <span>{{ skill.name }}</span>
+  <div class="skills-dark">
+    <div class="skill-category" *ngFor="let cat of categories">
+      <h3>{{ cat.title }}</h3>
+      <div class="chip-row">
+        <span class="chip" *ngFor="let item of cat.items">
+          <i [class]="item.icon"></i>
+          <span class="chip-label">{{ item.name }}</span>
+        </span>
+      </div>
     </div>
   </div>
 
