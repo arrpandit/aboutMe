@@ -47,3 +47,39 @@ section#experience {
   font-size: 0.95rem;
   color: #64748b;
 }
+
+.exp-title {
+  margin: 0 0 0.5rem 0;
+  cursor: pointer;
+  text-align: left;
+  font-weight: 700;
+}
+
+.exp-title strong {
+  font-weight: 800;
+}
+
+.exp-body {
+  text-align: left;
+  margin-top: 0.5rem;
+  color: #475569;
+  font-weight: 400;
+}
+
+.exp-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.exp-name {
+  flex: 1 1 auto;
+}
+
+.exp-period {
+  flex: 0 0 auto;
+  color: #64748b;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
