@@ -14,7 +14,13 @@
     </h4>
 
     <div class="exp-body" *ngIf="exp.open">
-      <p>{{ exp.description }}</p>
+      <p><br>{{ exp.description }}</p>
+
+      <div class="'tech-class">
+        <p *ngFor="let tech of exp.techs">
+          {{tech}}
+        </p>
+      </div>
     </div>
   </div>
 

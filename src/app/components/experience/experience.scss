@@ -1,85 +1,99 @@
 section#experience {
-  padding: 5rem 1.5rem;
-  color: #0f172a;
+    padding: 5rem 1.5rem;
+    color: #0f172a;
 }
 
 .section-header {
-  max-width: 760px;
-  margin: 0 auto 1.75rem;
-  text-align: center;
+    max-width: 760px;
+    margin: 0 auto 1.75rem;
+    text-align: center;
 }
 
 .section-header h2 {
-  font-size: clamp(2rem, 2.5vw, 3rem);
-  margin-bottom: 0.75rem;
+    font-size: clamp(2rem, 2.5vw, 3rem);
+    margin-bottom: 0.75rem;
 }
 
 .section-header p {
-  color: #475569;
-  line-height: 1.7;
-  margin: 0 auto;
-  max-width: 640px;
+    color: #475569;
+    line-height: 1.7;
+    margin: 0 auto;
+    max-width: 640px;
 }
 
 .project-card {
-  max-width: 880px;
-  margin: 1.5rem auto;
+    max-width: 880px;
+    margin: 1.5rem auto;
 }
 
 .project-card {
-  background: #ffffff;
-  border: 1px solid rgba(148, 163, 184, 0.16);
-  border-radius: 24px;
-  padding: 1.75rem;
-  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.08);
+    background: #ffffff;
+    border: 1px solid rgba(148, 163, 184, 0.16);
+    border-radius: 24px;
+    padding: 1.75rem;
+    box-shadow: 0 24px 60px rgba(15, 23, 42, 0.08);
 }
 
-.project-card h4 { margin: 0 0 0.8rem; }
+.project-card h4 {
+    margin: 0 0 0.8rem;
+}
 
 .project-card p,
 .project-meta {
-  color: #334155;
-  line-height: 1.75;
+    color: #334155;
+    line-height: 1.75;
 }
 
 .project-meta {
-  margin-top: 0.9rem;
-  font-size: 0.95rem;
-  color: #64748b;
+    margin-top: 0.9rem;
+    font-size: 0.95rem;
+    color: #64748b;
 }
 
 .exp-title {
-  margin: 0 0 0.5rem 0;
-  cursor: pointer;
-  text-align: left;
-  font-weight: 700;
+    margin: 0 0 0.5rem 0;
+    cursor: pointer;
+    text-align: left;
+    font-weight: 700;
 }
 
 .exp-title strong {
-  font-weight: 800;
+    font-weight: 800;
 }
 
 .exp-body {
-  text-align: left;
-  margin-top: 0.5rem;
-  color: #475569;
-  font-weight: 400;
+    text-align: left;
+    margin-top: 0.5rem;
+    color: #475569;
+    font-weight: 400;
 }
 
 .exp-heading {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
 }
 
 .exp-name {
-  flex: 1 1 auto;
+    flex: 1 1 auto;
 }
 
 .exp-period {
-  flex: 0 0 auto;
-  color: #64748b;
-  font-weight: 600;
-  font-size: 0.95rem;
+    flex: 0 0 auto;
+    color: #64748b;
+    font-weight: 600;
+    font-size: 0.95rem;
 }
+
+.tech-class {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-top: 12px;
+  
+    span {
+      display: inline-block;
+      white-space: nowrap;
+    }
+  }
