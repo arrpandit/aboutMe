@@ -1,13 +1,14 @@
 <section id="skills">
 
   <div class="section-header">
+    <span class="section-kicker">Technical toolkit</span>
     <h2>Skills & Expertise</h2>
-    <p>A collection of technologies I'm proficient with, from languages to frameworks and tools.</p>
+    <p>Production-focused technologies across application development, cloud, identity, data, and quality engineering.</p>
   </div>
 
   <div class="skills-dark">
     <div class="skill-category" *ngFor="let cat of categories">
-      <h3>{{ cat.title }}</h3>
+      <h3><i class="fa-solid fa-minus"></i>{{ cat.title }}</h3>
       <div class="chip-row">
         <span class="chip" *ngFor="let item of cat.items">
           <i [class]="item.icon"></i>

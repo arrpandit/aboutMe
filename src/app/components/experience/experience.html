@@ -1,27 +1,40 @@
 <section id="experience">
 
   <div class="section-header">
+    <span class="section-kicker">Career journey</span>
     <h2>Experience</h2>
-    <p>Roles where I led backend platforms, cloud migration, and identity integrations.</p>
+    <p>Enterprise experience across secure backend platforms, cloud migrations, identity integrations, and modern full-stack delivery.</p>
   </div>
 
-  <div class="project-card" *ngFor="let exp of experiences; let i = index">
-    <h4 class="exp-title" (click)="toggle(i)">
-      <div class="exp-heading">
-        <span class="exp-name"><strong>{{ exp.title }}</strong></span>
-        <span class="exp-period">{{ exp.period }}</span>
-      </div>
-    </h4>
+  <div class="experience-list">
+    <article class="experience-card" *ngFor="let exp of experiences; let i = index" [class.expanded]="exp.open">
+      <header class="exp-header" (click)="toggle(i)" role="button" tabindex="0" (keydown.enter)="toggle(i)" (keydown.space)="toggle(i)">
+        <div class="role-mark"><i class="fa-solid fa-briefcase"></i></div>
+        <div class="exp-heading">
+          <div>
+            <h3>{{ exp.title }}</h3>
+            <p class="company">{{ exp.company }}</p>
+          </div>
+          <div class="exp-period"><i class="fa-regular fa-calendar"></i>{{ exp.period }}</div>
+        </div>
+        <i class="fa-solid fa-chevron-down exp-toggle"></i>
+      </header>
 
-    <div class="exp-body" *ngIf="exp.open">
-      <p><br>{{ exp.description }}</p>
+      <div class="exp-body" *ngIf="exp.open">
+        <p class="exp-summary">{{ exp.description }}</p>
 
-      <div class="'tech-class">
-        <p *ngFor="let tech of exp.techs">
-          {{tech}}
-        </p>
+        <ul class="highlight-list">
+          <li *ngFor="let highlight of exp.highlights">
+            <i class="fa-solid fa-check"></i>
+            <span>{{ highlight }}</span>
+          </li>
+        </ul>
+
+        <div class="tech-class">
+          <span *ngFor="let tech of exp.techs">{{ tech }}</span>
+        </div>
       </div>
-    </div>
+    </article>
   </div>
 
 </section>
