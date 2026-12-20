@@ -1,7 +1,7 @@
 section#skills {
   padding: 5.5rem 1.5rem;
-  color: #F8FAFC;
-  background: #090E1A;
+  color: #0f172a;
+  background: #edf8ff;
 }
 
 .section-header {
@@ -13,7 +13,7 @@ section#skills {
 .section-kicker {
   display: inline-block;
   margin-bottom: 0.6rem;
-  color: #38BDF8;
+  color: #0369a1;
   font-size: 0.78rem;
   font-weight: 800;
   letter-spacing: 0.12em;
@@ -21,14 +21,14 @@ section#skills {
 }
 
 .section-header h2 {
-  color: #F8FAFC;
+  color: #0f172a;
   font-size: clamp(2.1rem, 3vw, 3.25rem);
   margin: 0 0 0.75rem;
   letter-spacing: -0.03em;
 }
 
 .section-header p {
-  color: #94A3B8;
+  color: #64748b;
   line-height: 1.7;
   margin: 0 auto;
   max-width: 680px;
@@ -44,13 +44,13 @@ section#skills {
 
 /* Dark skills area */
 .skills-dark {
-  background: rgba(17, 24, 39, .96);
-  border: 1px solid rgba(148, 163, 184, .16);
+  background: #ffffff;
+  border: 1px solid #bae6fd;
   border-radius: 22px;
   max-width: 1080px;
   margin: 1.5rem auto;
   padding: 2.25rem;
-  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.08);
+  box-shadow: 0 20px 50px rgba(2, 132, 199, 0.10);
 }
 
 .skill-category {
@@ -70,13 +70,13 @@ section#skills {
   align-items: center;
   gap: 0.5rem;
   margin: 0.55rem 0 0;
-  color: #E2E8F0;
+  color: #1e293b;
   font-size: 0.96rem;
   text-align: left;
 }
 
 .skill-category h3 i {
-  color: #38BDF8;
+  color: #0369a1;
   font-size: 0.65rem;
 }
 
@@ -90,11 +90,11 @@ section#skills {
   display: inline-flex;
   align-items: center;
   gap: 0.55rem;
-  background: rgba(30, 41, 59, .78);
-  border: 1px solid rgba(148, 163, 184, .18);
+  background: #f0f9ff;
+  border: 1px solid #bae6fd;
   padding: 0.58rem 0.78rem;
   border-radius: 10px;
-  color: #DBEAFE;
+  color: #334155;
   font-size: 0.88rem;
   font-weight: 700;
   transition:
@@ -111,13 +111,13 @@ section#skills {
 
 .chip i {
   width: 20px;
-  color: #38BDF8;
+  color: #0369a1;
   text-align: center;
   font-size: 1.05rem;
 }
 
 .chip-label {
-  color: #DBEAFE;
+  color: #334155;
 }
 
 @media (max-width: 700px) {

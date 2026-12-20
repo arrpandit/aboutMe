@@ -1,8 +1,8 @@
 section#contact {
   padding: 5.5rem 1.5rem;
   text-align: center;
-  color: #F8FAFC;
-  background: #090E1A;
+  color: #0f172a;
+  background: #eaf8ff;
 }
 
 .contact-card {
@@ -10,14 +10,14 @@ section#contact {
   margin: 0 auto;
   padding: 3.25rem 2rem;
   border-radius: 24px;
-  background: radial-gradient(circle at 50% 0%, rgba(56, 189, 248, .15), transparent 48%), rgba(17, 24, 39, .96);
-  border: 1px solid rgba(56, 189, 248, .22);
-  box-shadow: 0 20px 60px rgba(0, 0, 0, .24);
+  background: linear-gradient(135deg, #f0f9ff 0%, #ffffff 60%, #dff3ff 100%);
+  border: 1px solid #bae6fd;
+  box-shadow: 0 20px 60px rgba(2, 132, 199, 0.10);
 }
 
 .contact-kicker {
   display: inline-block;
-  color: #38BDF8;
+  color: #0369a1;
   font-size: 0.78rem;
   font-weight: 800;
   letter-spacing: 0.12em;
@@ -25,7 +25,7 @@ section#contact {
 }
 
 section#contact h2 {
-  color: #F8FAFC;
+  color: #0f172a;
   font-size: clamp(2rem, 3.5vw, 3.2rem);
   margin: 0.55rem 0 0.75rem;
   letter-spacing: -0.03em;
@@ -34,7 +34,7 @@ section#contact h2 {
 .contact-card p {
   max-width: 620px;
   margin: 0 auto;
-  color: #94A3B8;
+  color: #64748b;
   line-height: 1.7;
 }
 
@@ -50,20 +50,20 @@ section#contact h2 {
   display: inline-flex;
   align-items: center;
   gap: 0.65rem;
-  color: #E2E8F0;
+  color: #1e293b;
   text-decoration: none;
   font-weight: 800;
-  background: rgba(30, 41, 59, .82);
+  background: #ffffff;
   padding: 0.85rem 1.1rem;
   border-radius: 11px;
-  border: 1px solid rgba(148, 163, 184, .18);
+  border: 1px solid #bae6fd;
   transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
 }
 
 .primary-contact {
-  background: #38BDF8;
-  color: #090E1A;
-  border-color: #38BDF8;
+  background: #0284c7;
+  color: #ffffff;
+  border-color: #0284c7;
 }
 
 .contact-item:hover {
@@ -78,15 +78,15 @@ section#contact h2 {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  color: #38BDF8;
+  color: #0369a1;
 }
 
 .primary-contact .contact-icon {
-  color: #090E1A;
+  color: #ffffff;
 }
 
 .contact-item:not(.primary-contact) .contact-icon {
-  color: #38BDF8;
+  color: #0369a1;
 }
 
 .contact-item span {

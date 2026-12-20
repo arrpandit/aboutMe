@@ -1,7 +1,7 @@
 section#projects {
   padding: 5.5rem 1.5rem;
-  color: #F8FAFC;
-  background: linear-gradient(180deg,#111827 0%,#090E1A 100%);
+  color: #0f172a;
+  background: linear-gradient(180deg, #dff3ff 0%, #edf8ff 100%);
 }
 
 .section-header {
@@ -13,7 +13,7 @@ section#projects {
 .section-kicker {
   display: inline-block;
   margin-bottom: 0.6rem;
-  color: #38BDF8;
+  color: #0369a1;
   font-size: 0.78rem;
   font-weight: 800;
   letter-spacing: 0.12em;
@@ -21,14 +21,14 @@ section#projects {
 }
 
 .section-header h2 {
-  color: #F8FAFC;
+  color: #0f172a;
   font-size: clamp(2.1rem, 3vw, 3.25rem);
   margin: 0 0 0.75rem;
   letter-spacing: -0.03em;
 }
 
 .section-header p {
-  color: #94A3B8;
+  color: #64748b;
   line-height: 1.7;
   margin: 0 auto;
   max-width: 680px;
@@ -47,10 +47,10 @@ section#projects {
   display: flex;
   flex-direction: column;
   padding: 1.45rem;
-  background: rgba(17,24,39,.96);
-  border: 1px solid rgba(148,163,184,.16);
+  background: #ffffff;
+  border: 1px solid #bae6fd;
   border-radius: 20px;
-  box-shadow: 0 16px 42px rgba(0,0,0,.18);
+  box-shadow: 0 16px 42px rgba(2, 132, 199, 0.10);
   transition:
     transform 0.18s ease,
     box-shadow 0.18s ease,
@@ -77,14 +77,14 @@ section#projects {
   align-items: center;
   justify-content: center;
   border-radius: 13px;
-  background: rgba(56,189,248,.10);
-  color: #38BDF8;
-  border: 1px solid rgba(56,189,248,.24);
+  background: #e0f2fe;
+  color: #0369a1;
+  border: 1px solid #bae6fd;
   font-size: 1.15rem;
 }
 
 .project-category {
-  color: #94A3B8;
+  color: #64748b;
   font-size: 0.72rem;
   font-weight: 800;
   text-transform: uppercase;
@@ -92,14 +92,14 @@ section#projects {
 }
 
 .project-card h3 {
-  color: #F8FAFC;
+  color: #0f172a;
   margin: 0 0 0.7rem;
   font-size: 1.25rem;
 }
 
 .project-description {
   margin: 0;
-  color: #CBD5E1;
+  color: #334155;
   line-height: 1.65;
 }
 
@@ -115,7 +115,7 @@ section#projects {
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  color: #CBD5E1;
+  color: #334155;
   font-size: 0.86rem;
 }
 
@@ -137,15 +137,15 @@ section#projects {
   gap: 0.35rem;
   padding: 0.35rem 0.55rem;
   border-radius: 7px;
-  background: rgba(30,41,59,.82);
-  border: 1px solid rgba(148,163,184,.12);
-  color: #CBD5E1;
+  background: #f0f9ff;
+  border: 1px solid #bae6fd;
+  color: #475569;
   font-size: 0.72rem;
   font-weight: 700;
 }
 
 .project-meta i {
-  color: #38BDF8;
+  color: #0369a1;
 }
 
 .project-link {
@@ -157,8 +157,8 @@ section#projects {
   margin-top: 1rem;
   padding: 0.58rem 0.75rem;
   border-radius: 9px;
-  color: #090E1A;
-  background: #38BDF8;
+  color: #ffffff;
+  background: #0284c7;
   text-decoration: none;
   font-size: 0.82rem;
   font-weight: 800;

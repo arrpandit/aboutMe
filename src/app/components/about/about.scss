@@ -1,7 +1,7 @@
 section#about {
   padding: 5.5rem 1.5rem;
-  color: #F8FAFC;
-  background: #090E1A;
+  color: #0f172a;
+  background: #eaf8ff;
 }
 
 .section-header {
@@ -13,7 +13,7 @@ section#about {
 .section-kicker {
   display: inline-block;
   margin-bottom: 0.6rem;
-  color: #38BDF8;
+  color: #0369a1;
   font-size: 0.78rem;
   font-weight: 800;
   letter-spacing: 0.12em;
@@ -21,13 +21,13 @@ section#about {
 }
 
 .section-header h2 {
-  color: #F8FAFC;
+  color: #0f172a;
   font-size: clamp(2.1rem, 3vw, 3.25rem);
   margin: 0 0 0.75rem;
 }
 
 .section-header p {
-  color: #94A3B8;
+  color: #64748b;
   line-height: 1.7;
   margin: 0 auto;
   max-width: 680px;
@@ -42,26 +42,26 @@ section#about {
 }
 
 .about-card {
-  background: rgba(17, 24, 39, .96);
-  border: 1px solid rgba(148, 163, 184, .16);
+  background: #ffffff;
+  border: 1px solid #bae6fd;
   border-radius: 20px;
   padding: 1.75rem;
-  box-shadow: 0 16px 42px rgba(15, 23, 42, 0.06);
+  box-shadow: 0 16px 42px rgba(2, 132, 199, 0.10);
 }
 
 .about-card h3 {
-  color: #F8FAFC;
+  color: #0f172a;
   margin: 0 0 0.8rem;
 }
 
 .about-card p {
-  color: #CBD5E1;
+  color: #334155;
   line-height: 1.75;
   margin: 0 0 0.75rem;
 }
 
 .about-card p strong {
-  color: #7DD3FC;
+  color: #0369a1;
 }
 
 .about-card ul {
@@ -76,17 +76,17 @@ section#about {
   display: grid;
   grid-template-columns: 24px 1fr;
   gap: 0.55rem;
-  color: #CBD5E1;
+  color: #334155;
   line-height: 1.75;
 }
 
 .about-card li i {
-  color: #38BDF8;
+  color: #0284c7;
   margin-top: 0.2rem;
 }
 
 .about-card a {
-  color: #7DD3FC;
+  color: #0369a1;
   text-decoration: none;
 }
 
@@ -102,8 +102,8 @@ section#about {
   margin-top: 0.75rem;
   padding: 0.65rem 0.85rem;
   border-radius: 9px;
-  background: #38BDF8;
-  color: #090E1A !important;
+  background: #0284c7;
+  color: #fff !important;
   font-size: 0.82rem;
   font-weight: 800;
 }
@@ -133,7 +133,7 @@ section#about {
 }
 
 .certifications i {
-  color: #38BDF8;
+  color: #0284c7;
 }
 
 @media (max-width: 700px) {
